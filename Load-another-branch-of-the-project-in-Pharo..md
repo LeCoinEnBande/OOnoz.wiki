@@ -6,11 +6,12 @@ You can clone a local repository and load each package by hand with Monticello.
 
 ###Second: the easiest one
 
-You can execute this peace of code:
+You can execute this piece of code:
 
     Metacello new
 	githubUser: 'LeCoinEnBande' project: 'OOnoz' commitish: 'XXX' path: 'src';
 	baseline: 'OOnoz';
+        onWarningLog;
 	get;
 	load
 
