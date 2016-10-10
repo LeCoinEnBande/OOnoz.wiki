@@ -8,11 +8,6 @@ You can clone a local repository and load each package by hand with Monticello.
 
 You can execute this piece of code:
 
-    Metacello new
-	githubUser: 'LeCoinEnBande' project: 'OOnoz' commitish: 'XXX' path: 'src';
-	baseline: 'OOnoz';
-        onWarningLog;
-	get;
-	load
+OODevHelper installNewBranch: 'XXX'
 
 Where XXX is your branch name. For example: 'cf_basicMCQ'
