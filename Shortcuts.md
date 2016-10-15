@@ -5,6 +5,7 @@
 - Browse: cmd + b
 - Browse senders: cmd + n
 - Browse implementors: cmd + m
+- Find: shift + enter
 
 # Execution
 - Do it: cmd + d
